@@ -1,0 +1,10 @@
+Video URL:
+https://aryuio.github.io/player/?list=https://raw.githubusercontent.com/aryuio/be5f903e666e5958/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://aryuio.github.io/player/?list=https://raw.githubusercontent.com/aryuio/be5f903e666e5958/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/95235b62c6860a9dfb43cb79f6fab9af.ass
+  - eng (Subtitle 2): https://user-images.lasyhost.tech/subtitles/0a67702b60064fc4c03f5aac0bcbe0bc.ass
+  - eng (SDH): https://user-images.lasyhost.tech/subtitles/bed7b442c1ed3a566724cf949e164d24.ass
